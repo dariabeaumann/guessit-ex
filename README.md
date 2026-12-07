@@ -45,7 +45,12 @@ The incomplete queries are marked with `// IMPLEMENT ME` comments in
    psql postgres < schema.sql           # Postgres.app, or Homebrew
    ```
 
-2. Set the same password in the `DATABASE_URL` at the top of `server.js`.
+2. Whenever you run the application, set the `DATABASE_URL` environment
+   variable with the same password, for example:
+
+   ```bash
+   DATABASE_URL='postgresql://guessit:your-password@localhost:5432/guessit' npm run dev
+   ```
 
 3. Install the dependencies:
 
